@@ -57,3 +57,12 @@ GitHub: https://github.com/kavinrk413
 
 Designed and developed by Kavin M.# EDITH-AI-Portfolio
 AI-powered personal assistant with voice interaction, intelligent chat and persistent memory.
+## Application Screenshots
+
+![EDITH Interface 1](<localhost_8081 - Google Chrome 06-12-2026 20_37_26.png>)
+
+![EDITH Interface 2](<localhost_8081 - Google Chrome 06-12-2026 20_37_40.png>)
+
+![EDITH Interface 3](<localhost_8081 - Google Chrome 06-12-2026 20_40_24.png>)
+
+![EDITH Interface 4](<localhost_8081 - Google Chrome 06-12-2026 20_40_35.png>)
